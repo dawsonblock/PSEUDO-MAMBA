@@ -34,8 +34,6 @@ on:
         required: false
         type: string
 
-  push:
-
 jobs:
   build-wheels:
     uses: ./.github/workflows/_build.yml
